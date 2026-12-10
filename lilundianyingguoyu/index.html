@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>理论电影国语免费观看_经典剧情片国语在线_电影理论与佳片赏析</title>
+<meta name="description" content="理论电影国语免费观看专题页，汇集经典剧情片国语在线观看与深度解析，从叙事结构、镜头语言到人物塑造，提供可阅读可收藏的电影理论赏析与佳片推荐。">
+<meta name="keywords" content="理论电影国语免费观看,经典剧情片国语在线,电影理论与佳片赏析">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#182233;
+  --ink-soft:#3d4a61;
+  --brand:#1f4e8c;
+  --brand-2:#2f6fb5;
+  --accent:#c8673a;
+  --accent-soft:#f3d9c9;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --line:#dbe3ef;
+  --shadow:0 10px 30px rgba(24,34,51,.08)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line)
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;letter-spacing:.02em;color:var(--ink)}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:.7rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900
+}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-links a{padding:.5rem .8rem;border-radius:.6rem;font-size:.94rem;color:var(--ink-soft);font-weight:500}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e4ecf8;color:var(--brand);outline:none}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:.6rem;padding:.45rem .7rem;font-size:1.15rem;color:var(--brand);cursor:pointer
+}
+@media (max-width:860px){
+  .menu-btn{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.15rem;
+    display:none;box-shadow:var(--shadow)
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem;border-bottom:1px dashed var(--line);border-radius:0}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#132a4a 0%,#1f4e8c 52%,#2f6fb5 100%);
+  color:#eef4ff;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem)
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(ellipse at center,rgba(200,103,58,.34),transparent 68%);
+  pointer-events:none
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.32;margin:.6rem 0 1rem;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd9c3}
+.hero p.lead{color:#cbd9ee;font-size:clamp(.95rem,1.5vw,1.06rem);margin:0 0 1.5rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:.7rem;padding:.72rem 1.25rem;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b3592f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#eef4ff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{border-radius:1.1rem;overflow:hidden;border:1px solid rgba(255,255,255,.25);box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.hero-figure figcaption{font-size:.78rem;color:#bfd0e8;padding:.6rem .8rem;background:rgba(9,20,36,.55)}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+}
+
+/* quick stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:-1.4rem;position:relative;z-index:2}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1rem 1.1rem;
+  box-shadow:var(--shadow)
+}
+.stat b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.3rem,2.6vw,1.85rem);margin:.35rem 0 .6rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.96rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+@media (max-width:920px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:1rem;overflow:hidden;
+  box-shadow:0 4px 14px rgba(24,34,51,.05);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cdea}
+.card figure{margin:0;overflow:hidden;background:#dbe3ef}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover figure img{transform:scale(1.05)}
+.card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  font-size:.75rem;padding:.18rem .6rem;border-radius:999px;
+  background:#e8eff9;color:var(--brand);border:1px solid #cfdff3
+}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.4rem}
+.like{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:.55rem;
+  padding:.3rem .65rem;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:.18s
+}
+.like:hover{border-color:var(--accent);color:var(--accent)}
+.like.active{background:var(--accent-soft);border-color:var(--accent);color:#a24d27;font-weight:600}
+.card-link{font-size:.85rem;font-weight:600}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:.75rem .9rem
+}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.35rem .85rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.18s
+}
+.filter-bar .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-bar .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem;flex:1 1 220px;max-width:320px}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:.6rem;padding:.45rem .7rem;
+  font-size:.88rem;color:var(--ink);background:#fff
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:.6rem;padding:.45rem .9rem;
+  font-size:.85rem;cursor:pointer
+}
+.search-box button:hover{background:var(--brand-2)}
+.empty-tip{display:none;color:var(--ink-soft);font-size:.9rem;padding:.6rem 0}
+.empty-tip.show{display:block}
+
+/* article / analysis */
+.analysis{
+  background:var(--card);border:1px solid var(--line);border-radius:1.1rem;padding:clamp(1.2rem,3vw,2.2rem);
+  display:grid;grid-template-columns:1.05fr .75fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:start
+}
+@media (max-width:880px){.analysis{grid-template-columns:1fr}}
+.analysis h2{font-size:clamp(1.25rem,2.4vw,1.7rem);margin:.2rem 0 .8rem;line-height:1.4}
+.analysis p{color:var(--ink-soft);margin:.5rem 0}
+.checklist{list-style:none;padding:0;margin:.8rem 0 0;display:grid;gap:.55rem}
+.checklist li{position:relative;padding-left:1.6rem;font-size:.94rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"◆";position:absolute;left:0;top:.05rem;color:var(--accent);font-size:.8rem
+}
+.aside-box{background:linear-gradient(165deg,#eaf1fb,#f7f4ef);border:1px solid var(--line);border-radius:1rem;padding:1.2rem}
+.aside-box h3{margin:.1rem 0 .7rem;font-size:1.02rem}
+.aside-box ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.9rem;display:grid;gap:.45rem}
+.aside-note{margin-top:.9rem;font-size:.82rem;color:#5c6a80;border-top:1px dashed #c9d6e8;padding-top:.7rem}
+
+/* people */
+.person{display:flex;gap:.9rem;align-items:flex-start}
+.person .avatar{
+  width:3.1rem;height:3.1rem;border-radius:50%;flex:0 0 auto;object-fit:cover;border:2px solid #cfdff3
+}
+.person h3{margin:0 0 .2rem;font-size:1rem}
+.person .role{font-size:.8rem;color:var(--accent);font-weight:600}
+.person p{font-size:.88rem;color:var(--ink-soft);margin:.35rem 0 0}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:.85rem;background:var(--card);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ico{color:var(--accent);transition:transform .25s;font-size:.8rem}
+.faq-item.open .faq-q .ico{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* footer */
+footer.site{
+  background:#11213a;color:#b9c8dd;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:780px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+footer.site a{color:#b9c8dd}
+footer.site a:hover{color:#ffd9c3}
+.foot-brand p{font-size:.88rem;margin:.6rem 0 0;color:#9fb2cc;max-width:34ch}
+.copy{border-top:1px solid #22375a;margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8296b3;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:.6rem;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,22,38,.55);display:none;z-index:150;
+  align-items:center;justify-content:center;padding:5vw
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:1rem;max-width:460px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3)
+}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin:.3rem 0}
+.modal .close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:none;border-radius:.6rem;
+  padding:.55rem 1.1rem;font-size:.9rem;cursor:pointer
+}
+.modal .close:hover{background:var(--brand-2)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:90
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* misc text block */
+.prose{max-width:820px}
+.prose p{color:var(--ink-soft);margin:.6rem 0}
+.notice{
+  border-left:4px solid var(--accent);background:#fdf3ec;padding:.9rem 1.1rem;border-radius:.6rem;
+  font-size:.9rem;color:#7d4a2c;margin-top:1rem
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="理论电影国语免费观看 首页">
+      <span class="mark" aria-hidden="true">影</span>
+      <span>理论电影国语免费观看</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#films">佳片精选</a></li>
+      <li><a href="#theory">理论解读</a></li>
+      <li><a href="#voices">影人观点</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#about">关于我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">剧情片赏析 · 国语视听</span>
+        <h1 id="heroTitle">理论电影国语免费观看：<em>看懂镜头背后的叙事逻辑</em></h1>
+        <p class="lead">以经典剧情片为入口，用通俗的国语讲解拆解影像语言。这里不追逐喧闹，只把叙事结构、场面调度与人物弧光讲清楚，让每一次观看都变成一次有收获的电影理论练习。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">开始挑选佳片</a>
+          <a class="btn btn-ghost" href="#theory">阅读理论解读</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="老式放映厅内暖色灯光下的电影银幕与座椅" loading="eager" width="900" height="600">
+        <figcaption>放映厅里的光与影，是理解电影叙事的第一现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="平台数据概览">
+      <div class="stat"><b>1280+</b><span>国产剧情片条目解析</span></div>
+      <div class="stat"><b>96</b><span>期理论专题细读</span></div>
+      <div class="stat"><b>24万</b><span>位读者参与讨论</span></div>
+      <div class="stat"><b>每日</b><span>更新佳片与影评</span></div>
+    </div>
+  </div>
+
+  <!-- FILMS -->
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Curated Films</span>
+        <h2 id="filmsTitle">佳片精选：值得反复拆解的国语剧情片</h2>
+        <p>以下片单围绕"理论电影国语免费观看"这一主题整理，按叙事类型分组。每一部都配有可讨论的理论角度，方便你边看边思辨。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选与搜索">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="narrative" type="button">叙事结构</button>
+        <button class="chip" data-filter="camera" type="button">镜头语言</button>
+        <button class="chip" data-filter="character" type="button">人物弧光</button>
+        <div class="search-box">
+          <input id="filmSearch" type="search" placeholder="搜索片名或关键词" aria-label="搜索片名或关键词">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的片目，换个关键词试试。</p>
+
+      <div class="grid-3" id="filmGrid">
+        <article class="card" data-cat="narrative">
+          <figure><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="黄昏时分的城市街道与行人剪影，适合叙事结构分析" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <div class="tag-row"><span class="tag">叙事结构</span><span class="tag">群像</span></div>
+            <h3>三线并行的都市群像</h3>
+            <p>三条时间线在一个雨夜汇合，讨论点在于"巧合是否可信"。影片用重复道具完成因果闭环，是学习多线叙事的良好样本。</p>
+            <div class="card-foot">
+              <button class="like" type="button" data-count="128" aria-pressed="false">♡ <span>128</span></button>
+              <a class="card-link" href="#theory">读解析 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="camera">
+          <figure><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="影院放映机投射出的光束，用于镜头语言主题配图" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <div class="tag-row"><span class="tag">镜头语言</span><span class="tag">长镜头</span></div>
+            <h3>一镜到底的走廊调度</h3>
+            <p>一段四分二十秒的横移长镜头，把角色的犹疑完整保留在画面里。分析它的场面调度，比记住剧情更有价值。</p>
+            <div class="card-foot">
+              <button class="like" type="button" data-count="96" aria-pressed="false">♡ <span>96</span></button>
+              <a class="card-link" href="#theory">读解析 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="character">
+          <figure><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="电影院红色座椅与银幕，人物弧光主题配图" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <div class="tag-row"><span class="tag">人物弧光</span><span class="tag">成长</span></div>
+            <h3>沉默父亲的三次转身</h3>
+            <p>全片台词不多，人物转变靠三次背影镜头完成。适合练习"用视觉替代台词"的表演与摄影协作。</p>
+            <div class="card-foot">
+              <button class="like" type="button" data-count="215" aria-pressed="false">♡ <span>215</span></button>
+              <a class="card-link" href="#theory">读解析 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="narrative">
+          <figure><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="胶片与摄影设备特写，叙事主题配图" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <div class="tag-row"><span class="tag">叙事结构</span><span class="tag">反转</span></div>
+            <h3>倒叙里的真相拼图</h3>
+            <p>从结尾倒推的开场，让观众与角色信息量不对等。讨论它如何用信息差制造悬念，而不是依赖巧合。</p>
+            <div class="card-foot">
+              <button class="like" type="button" data-count="74" aria-pressed="false">♡ <span>74</span></button>
+              <a class="card-link" href="#theory">读解析 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="camera">
+          <figure><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="暗色放映厅中的银幕光与观众轮廓，镜头主题配图" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <div class="tag-row"><span class="tag">镜头语言</span><span class="tag">光影</span></div>
+            <h3>雨夜窗棂的框式构图</h3>
+            <p>窗框、门框反复出现，把人物困在画中。这类构图是电影理论课常讲的"空间即心理"，理解后观看体验完全不同。</p>
+            <div class="card-foot">
+              <button class="like" type="button" data-count="161" aria-pressed="false">♡ <span>161</span></button>
+              <a class="card-link" href="#theory">读解析 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="character">
+          <figure><img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=70" alt="夜色城市灯光映在人物脸上，人物主题配图" loading="lazy" width="700" height="440"></figure>
+          <div class="body">
+            <div class="tag-row"><span class="tag">人物弧光</span><span class="tag">群戏</span></div>
+            <h3>饭桌上的四个秘密</h3>
+            <p>一场家宴戏，四个角色四段独白，靠座位与视线完成权力关系。可当作表演调度与群戏分析的入门片段。</p>
+            <div class="card-foot">
+              <button class="like" type="button" data-count="189" aria-pressed="false">♡ <span>189</span></button>
+              <a class="card-link" href="#theory">读解析 →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- THEORY -->
+  <section id="theory" aria-labelledby="theoryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Reading Theory</span>
+        <h2 id="theoryTitle">理论解读：把"看热闹"变成"看得懂"</h2>
+        <p>电影理论并不玄虚，它只是把直觉整理成语言。以下四个角度，配合片单中的片段一起看，会更有体感。</p>
+      </div>
+
+      <div class="analysis">
+        <div>
+          <h2 style="font-size:1.15rem">四把钥匙：从结构到情绪</h2>
+          <p>很多观众看完一部国语剧情片，记住的是情绪，却说不出为什么被打动。理论的作用，是帮你把"好看"拆成可复述的要素：故事如何组织、镜头如何安排、人物如何变化、声音如何参与叙事。</p>
+          <p>以叙事结构为例，主流商业片常用三幕式，冲突在前三十分钟建立，中段升级，结尾回收。而艺术性更强的作品往往故意打乱时间顺序，用碎片让观众参与拼图。两种方式没有高下，只有是否服务于主题。</p>
+          <p>再看镜头语言。景别、角度、运动方向都在传递态度。仰拍让人显得强势，俯拍制造压迫，长镜头保留真实的时间感，剪辑则制造判断与跳跃。理解了这些，你在"理论电影国语免费观看"时会更关注画面本身，而不是只等剧情转折。</p>
+          <ul class="checklist">
+            <li>叙事结构：时间线、信息差、因果闭环是否成立。</li>
+            <li>场面调度：人物站位、画面重心、空间层次是否清晰。</li>
+            <li>人物弧光：角色起点与终点之间，发生了什么不可逆的变化。</li>
+            <li>声音设计：环境声、静默与配乐，如何替代台词表达情绪。</li>
+          </ul>
+          <div class="notice">建议做法：选一部片，只看前十分钟，记录每个镜头的景别与人物位置，再对照影评验证自己的判断。</div>
+        </div>
+        <aside class="aside-box">
+          <h3>本期专题速览</h3>
+          <ul>
+            <li>专题一：多线叙事的时间缝合技巧</li>
+            <li>专题二：长镜头中的表演节奏</li>
+            <li>专题三：框式构图与角色困境</li>
+            <li>专题四：国语对白中的潜台词</li>
+            <li>专题五：结尾开放式设计的利与弊</li>
+          </ul>
+          <p class="aside-note">专题内容每周更新，适合搭配片单逐部观看，边看边记，收获更扎实。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voicesTitle">影人观点：来自创作一线的经验</h2>
+        <p>镜头之外的判断，往往更能解释成片的样子。以下观点聚焦国语剧情片的创作与剪辑实践。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="body">
+            <div class="person">
+              <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="青年导演林知远的人物头像" loading="lazy" width="120" height="120">
+              <div>
+                <h3>林知远 · 导演</h3>
+                <span class="role">叙事实践</span>
+              </div>
+            </div>
+            <p>“多线叙事最难的不是线索多，而是每条线都要有独立的情感重量。如果观众只关心其中一条，另外两条就成了负担。”</p>
+            <div class="card-foot">
+              <button class="like" type="button" data-count="63" aria-pressed="false">♡ <span>63</span></button>
+              <button class="card-link" type="button" data-author="林知远" style="background:none;border:none;padding:0;cursor:pointer;font:inherit;font-weight:600">关于作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="body">
+            <div class="person">
+              <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="剪辑师周澜的人物头像" loading="lazy" width="120" height="120">
+              <div>
+                <h3>周澜 · 剪辑师</h3>
+                <span class="role">节奏与留白</span>
+              </div>
+            </div>
+            <p>“剪掉一句台词，观众会自己补上。留白不是省略，是把解释权交给观众，这种信任感让观影体验更私人。”</p>
+            <div class="card-foot">
+              <button class="like" type="button" data-count="88" aria-pressed="false">♡ <span>88</span></button>
+              <button class="card-link" type="button" data-author="周澜" style="background:none;border:none;padding:0;cursor:pointer;font:inherit;font-weight:600">关于作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="body">
+            <div class="person">
+              <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="摄影师程望的人物头像" loading="lazy" width="120" height="120">
+              <div>
+                <h3>程望 · 摄影指导</h3>
+                <span class="role">光影判断</span>
+              </div>
+            </div>
+            <p>“我们会在同一个房间拍三遍不同色温的光，让人物在不同的情绪里。光不是装饰，是叙事的一部分。”</p>
+            <div class="card-foot">
+              <button class="like" type="button" data-count="51" aria-pressed="false">♡ <span>51</span></button>
+              <button class="card-link" type="button" data-author="程望" style="background:none;border:none;padding:0;cursor:pointer;font:inherit;font-weight:600">关于作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="body">
+            <div class="person">
+              <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="影评人苏迟的人物头像" loading="lazy" width="120" height="120">
+              <div>
+                <h3>苏迟 · 影评人</h3>
+                <span class="role">文本细读</span>
+              </div>
+            </div>
+            <p>“好的国产剧情片不怕被拆解。细节越经得起讨论，作品的生命力就越长，观众也会因此更愿意回看。”</p>
+            <div class="card-foot">
+              <button class="like" type="button" data-count="142" aria-pressed="false">♡ <span>142</span></button>
+              <button class="card-link" type="button" data-author="苏迟" style="background:none;border:none;padding:0;cursor:pointer;font:inherit;font-weight:600">关于作者</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / PROSE -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap prose">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2 id="aboutTitle">关于这个电影理论赏析空间</h2>
+      </div>
+      <p>“理论电影国语免费观看”是一个以国产剧情片为核心的内容栏目。我们相信，观看本身可以更主动：知道镜头为什么停在这里，知道一场戏为什么让人不舒服，知道结尾的沉默为何比台词更有力量。这些理解不会削弱观影的乐趣，反而会让它更持久。</p>
+      <p>栏目内容分为三条线。第一条是片单，围绕叙事、镜头、人物三类角度挑片，帮助你在有限时间里找到值得讨论的作品。第二条是理论解读，用日常语言说明结构、调度、表演与声音的关系，不堆术语。第三条是影人观点，邀请创作者聊他们在剪辑台前的取舍，让观众看到成片之前的那些可能性。</p>
+      <p>我们不评价谁比谁高级。商业类型片和作者电影都有各自的规则，理解规则之后的观看，才不会被情节牵着走。你会发现，一部片子在第二次观看时完全变了样：原本不起眼的空镜成了线索，一句轻描淡写的对白成了伏笔。这正是电影理论的魅力——它把重复观看变成新的发现。</p>
+      <p>为了让阅读更顺畅，页面提供了标签筛选与关键词搜索，你可以按叙事结构、镜头语言、人物弧光快速定位片单；每张卡片都支持点赞，喜欢的作者可以点开介绍。我们也整理了常见问题，涵盖阅读顺序、片单更新、内容合作等方向，帮助新读者快速上手。</p>
+      <p>最后一点建议：不要急着看解析。先完整看片，写下三个疑问，再回来读。带着问题阅读，理论才会变成你自己的判断力，而不是别人的结论。这也是"理论电影国语免费观看"这个专题最想传递的态度——看电影，也看见电影。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于片单、理论与阅读方式的高频问题，点击展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">没有电影基础，能读懂理论解读吗？<span class="ico">▼</span></button>
+        <div class="faq-a">可以。栏目刻意避免堆叠术语，先讲现象再讲概念，例如先用"人物为什么被压在画面一角"引出空间与心理的关系。读完后配合片单观看，理解会更具体。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次？<span class="ico">▼</span></button>
+        <div class="faq-a">片单以周为节奏更新，每期围绕一个理论话题补充两到三部国语剧情片，并同步更新对应的镜头分析。历史片单会保留在页面中，方便回看。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">点赞数会一直保留吗？<span class="ico">▼</span></button>
+        <div class="faq-a">当前页面的点赞为前端交互演示，点击后数字立即变化并可取消，状态在本次浏览中保留。刷新页面后恢复初始数值，方便反复体验。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何参与影评投稿？<span class="ico">▼</span></button>
+        <div class="faq-a">页面底部设有投稿入口。提交时需要附上片名、讨论角度与正文大纲，编辑会在一周内回复是否采用。我们更欢迎有具体镜头依据的分析，而不是纯感受式的短评。</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo" style="color:#fff">
+          <span class="mark" aria-hidden="true">影</span>
+          <span>理论电影国语免费观看</span>
+        </div>
+        <p>用理论的眼睛重看国语剧情片，从叙事结构到镜头语言，记录每一次理解的进步。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#films">佳片精选</a></li>
+          <li><a href="#theory">理论解读</a></li>
+          <li><a href="#voices">影人观点</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与与联系</h4>
+        <ul>
+          <li><button id="copyLink" type="button" style="background:none;border:none;padding:0;color:#b9c8dd;font:inherit;cursor:pointer">复制本页链接</button></li>
+          <li><button id="openSubmit" type="button" style="background:none;border:none;padding:0;color:#b9c8dd;font:inherit;cursor:pointer">影评投稿入口</button></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 理论电影国语免费观看 · 内容仅供观影学习与讨论</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody">内容加载中。</p>
+    <button class="close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "理论电影国语免费观看",
+  "url": "https://example.com/",
+  "description": "理论电影国语免费观看专题站，提供经典剧情片的国语赏析与电影理论解读。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "理论电影国语免费观看"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* mobile nav */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* likes */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like');
+    if(!btn) return;
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var label = btn.querySelector('span');
+    var active = btn.classList.toggle('active');
+    btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    if(active){
+      btn.firstChild.textContent = '♥ ';
+      label.textContent = base + 1;
+    }else{
+      btn.firstChild.textContent = '♡ ';
+      label.textContent = base;
+    }
+  });
+
+  /* author modal */
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mBody = document.getElementById('modalBody');
+  var authorInfo = {
+    '林知远':'青年导演，长期关注城市题材与多线叙事，作品以克制的对白与精密的时间结构见长。',
+    '周澜':'资深剪辑师，参与多部国语剧情片的后期制作，擅长用留白控制情绪节奏。',
+    '程望':'摄影指导，主张用色温而非滤镜表达人物状态，重视自然光的层次。',
+    '苏迟':'影评人，专注国产剧情片的文本细读，强调用镜头细节支撑观点。'
+  };
+  document.addEventListener('click', function(e){
+    var t = e.target.closest('[data-author]');
+    if(t){
+      var name = t.getAttribute('data-author');
+      mTitle.textContent = name + ' · 作者信息';
+      mBody.textContent = authorInfo[name] || '暂无更多信息。';
+      mask.classList.add('show');
+    }
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('show');
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var searchInput = document.getElementById('filmSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = card.textContent.toLowerCase();
+      var searchOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(cards.filter(function(c){return c.style.display !== 'none';}).length === 0){
+      toast('未找到匹配片目，试试"叙事"或"镜头"');
+    }else{
+      toast('已按关键词筛选片单');
+    }
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+    function fallback(){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(err){
+        toast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* submit modal */
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    mTitle.textContent = '影评投稿入口';
+    mBody.textContent = '请准备片名、讨论角度与正文大纲（300字以上），发送至编辑邮箱 review@example.com，我们会在七个工作日内回复。';
+    mask.classList.add('show');
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
